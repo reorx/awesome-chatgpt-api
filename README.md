@@ -308,6 +308,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A MacOS app that allows you to rewrite text using the ChatGPT API. Select text in any app and choose one of the options in the RewriteBar to rewrite the selected text. You can create your own presets for specific workflows.
 
+- [Destiny](https://nandai.org/integrations/openrouter-macos-keychain-byok)
+
+    A native Swift 6 / Metal 3 macOS desktop AI workstation combining zero-telemetry offline Apple Silicon inference (78.62 tok/s on M4 Pro) with macOS Keychain-isolated BYOK cloud routing and 22 built-in MCP tools.
+
 
 ## CLI
 
