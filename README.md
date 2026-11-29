@@ -308,6 +308,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A MacOS app that allows you to rewrite text using the ChatGPT API. Select text in any app and choose one of the options in the RewriteBar to rewrite the selected text. You can create your own presets for specific workflows.
 
+- [Desktop LLM Helper](https://github.com/avin/desktop-llm-helper)
+
+    A Windows app that runs your own prompts on text selected in any app. Press a hotkey and pick a task: the answer replaces the selection (translate, fix grammar, rewrite) or opens in a chat window with follow-up questions. Works with the OpenAI API key or any OpenAI-compatible endpoint, a separate model per task, open source (GPL-3.0).
+
 
 ## CLI
 
