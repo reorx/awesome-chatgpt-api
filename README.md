@@ -200,6 +200,11 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
 ### Special-purpose
 
+- [Present of AI](https://presentofai.com/)
+
+    AI industry intelligence hub with a read-only MCP endpoint (`https://presentofai.com/mcp`), a daily tracker of 16,700+ open AI roles, and an open CC BY 4.0 timeline dataset of 5,200+ sourced AI events.
+
+
 - [ChatFiles](https://github.com/guangzhengli/ChatFiles)
 
     A web app that let you upload your file and have a conversation with it.
