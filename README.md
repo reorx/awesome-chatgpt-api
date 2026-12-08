@@ -266,6 +266,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A ChatGPT API client running on the iOS. With features like voice input and TTS.
 
+- [AgentDo](https://ad9.ai/en/)
+
+    Native Rust desktop AI workspace for Windows & macOS (`$0` forever BYOK local core + Ollama/LM Studio) featuring a side-by-side Context Deck (`⌘+.` / `Ctrl+Shift+.`), 1-click setup/repair for 22 local AI tools (Claude Code, OpenClaw, Cherry Studio, SillyTavern, Cursor), 1-second SHA-256 config rollback, 3-layer CJK IME send guards, and 100% offline AI Coding Wrapped.
+
 - [MindMac](https://mindmac.app)
 
     Effortlessly manage your chats and folders while monitoring costs with intuitive macOS app, powered by ChatGPT API and designed for maximum productivity. Built-in prompt templates, support GPT-3.5 and GPT-4.
