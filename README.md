@@ -308,6 +308,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A MacOS app that allows you to rewrite text using the ChatGPT API. Select text in any app and choose one of the options in the RewriteBar to rewrite the selected text. You can create your own presets for specific workflows.
 
+- [Plainsay](https://github.com/conrader/plainsay)
+
+    An MIT-licensed native macOS menu bar dictation app for Apple silicon. Transcribes speech on-device with WhisperKit and NVIDIA Parakeet TDT v3, and supports BYOK OpenAI API (`/v1/audio/transcriptions` and `/chat/completions`) for optional text polishing.
+
 
 ## CLI
 
