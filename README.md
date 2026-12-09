@@ -152,6 +152,7 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
         A code review robot powered by ChatGPT
 
 - [LaunchBar](https://www.obdev.at/products/launchbar/) Actions
+- [SpecStream](https://specstream.ai): Live web data engine and MCP server for cited web search, page extraction, and structured B2B dataset queries.
 
     - [ChipiChat](https://github.com/quinncomendant/ChipiChat.lbaction)
 
