@@ -476,6 +476,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
 ### Tools
 
+- [x402.fored.id](https://x402.fored.id/.well-known/x402)
+
+    334+ pay-per-call Base & Polygon USDC x402 developer and security APIs plus 663+ MCP tools (`https://x402.fored.id/mcp`, source: [oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools)) — zero API keys or signup required for AI agents.
+
 - [LlamaIndex 🦙 \(GPT Index\)](https://github.com/jerryjliu/gpt_index)
 
     LlamaIndex (GPT Index) is a project that provides a central interface to connect your LLM's with external data. It has a set of data structures that allow you to index your data for various LLM tasks, and remove concerns over prompt size limitations.
