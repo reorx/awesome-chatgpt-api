@@ -476,6 +476,7 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
 ### Tools
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible AI API gateway (`https://api.aethercomputee.com/v1`) offering 5M free tokens/day (50M/month, no credit card) across `deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, and `claude-fable-5.2` (20 req/day).
 - [LlamaIndex 🦙 \(GPT Index\)](https://github.com/jerryjliu/gpt_index)
 
     LlamaIndex (GPT Index) is a project that provides a central interface to connect your LLM's with external data. It has a set of data structures that allow you to index your data for various LLM tasks, and remove concerns over prompt size limitations.
