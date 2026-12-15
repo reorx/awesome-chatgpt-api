@@ -240,6 +240,9 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month.
 
+- [Autotouch AI](https://www.autotouch.ai)
+
+    AI-first B2B sales engagement platform where AI agents research accounts, find verified work emails and mobiles, and draft multichannel outreach sequences with rep approval. Includes a hosted remote MCP server for ChatGPT and Claude ([docs](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)) and open-source CLI/SDKs.
 
 ## Desktop & Mobile Apps
 
