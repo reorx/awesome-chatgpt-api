@@ -505,6 +505,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     An OpenAI API reverse proxy that can be deployed on Cloudflare Workers and Vercel Edge.
     Helpful for bypassing network restrictions or IP rate limits.
 
+- [AI Panel](https://github.com/ai-dashboad/ai-panel)
+
+    Self-hosted gateway that serves one OpenAI-compatible endpoint, including `/v1/chat/completions`, over your own upstream provider keys, with key pooling, failover and per-key usage limits.
+
 
 ### Articles
 
