@@ -278,6 +278,10 @@
 
     这是一个Android应用程序，通过调度和自动发送SMS文本消息(以及电话和电子邮件)来帮助您保持联系，同时利用ChatGPT生成消息。
 
+- [Foreverse](https://foreverse.app)
+
+    原生 Android/iOS AI 小说分支续写阅读器与兼容 SillyTavern 角色卡/世界书/预设/正则的手机酒馆客户端，支持自定义 OpenAI `/chat/completions` 及 60+ 供应商 API Key（闭源移动端 App，另提供免费纯浏览器本地角色卡工具 [foreverse.app/labs](https://foreverse.app/labs)）。
+
 
 ## CLI
 

@@ -308,6 +308,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A MacOS app that allows you to rewrite text using the ChatGPT API. Select text in any app and choose one of the options in the RewriteBar to rewrite the selected text. You can create your own presets for specific workflows.
 
+- [Foreverse](https://foreverse.app)
+
+    A native Android and iOS AI novel continuation reader and SillyTavern-compatible roleplay client (character cards, lorebooks, presets, regex) supporting custom OpenAI `/chat/completions` API keys and 60+ providers. Closed-source mobile app; also offers free local-only browser card tools at [foreverse.app/labs](https://foreverse.app/labs).
+
 
 ## CLI
 
