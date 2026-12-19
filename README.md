@@ -325,6 +325,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A CLI that writes your git commit messages for you with AI.
 
+- [youtube-transcript-toolkit (CleanTranscript)](https://github.com/zhaolinnan12/youtube-transcript-toolkit)
+
+    Zero-dependency MIT CLI & WebVTT/SRT subtitle cleaner that strips timestamps and rolling duplicates to cut LLM input tokens by 40–60%. Paired with a free no-login web tool at [cleantranscript.com](https://cleantranscript.com/youtube-transcript-for-chatgpt) and Official Remote MCP server (`https://cleantranscript.com/mcp`).
+
 - [cz-git](https://github.com/Zhengqbbb/cz-git)
 
     A Commitizen CLI and Commitizen adapter generate standardized commit messages with AI. [Recipes/OpenAI](https://cz-git.qbb.sh/recipes/openai)
