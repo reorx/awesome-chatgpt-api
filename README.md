@@ -501,6 +501,7 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     Calculate how much it will cost to generate certain number of words by using OpenAI GPT-3.5 API.
 
 - [OpenAI proxy](https://github.com/egoist/openai-proxy)
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
 
     An OpenAI API reverse proxy that can be deployed on Cloudflare Workers and Vercel Edge.
     Helpful for bypassing network restrictions or IP rate limits.
