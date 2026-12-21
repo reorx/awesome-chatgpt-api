@@ -309,6 +309,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     A MacOS app that allows you to rewrite text using the ChatGPT API. Select text in any app and choose one of the options in the RewriteBar to rewrite the selected text. You can create your own presets for specific workflows.
 
 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go)
+
+    Open-source mobile Codex CLI & real-time voice agent for Android (plus iOS & HarmonyOS) bringing Skydive-grade live voice piloting and isolated background virtual-screen control to any API/model without requiring an official ChatGPT login.
+
 ## CLI
 
 - [ShellGPT](https://github.com/TheR1D/shell_gpt)
