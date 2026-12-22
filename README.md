@@ -159,6 +159,7 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
 
 ## Web Apps
+- [Image to Excel](https://imagetoexcel.io/) - Browser-based, layout-aware AI OCR tool that converts images, receipts, and scanned PDFs into structured Excel (`.xlsx`) and CSV spreadsheets.
 
 
 ### ChatGPT-like UI
