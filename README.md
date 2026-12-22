@@ -505,6 +505,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     An OpenAI API reverse proxy that can be deployed on Cloudflare Workers and Vercel Edge.
     Helpful for bypassing network restrictions or IP rate limits.
 
+- [Veselo AI](https://veselo.ai)
+
+    Unified OpenAI-compatible AI API gateway for chat, embeddings, image, video, and audio models ([model catalog](https://veselo.ai/models)), with an npm CLI (`npx veselo-ai`), remote MCP server (`https://veselo.ai/mcp`), Homebrew tap (`KOLAYDER69/homebrew-tap`), and TypeScript, Go, Rust, and PHP SDKs ([docs](https://github.com/KOLAYDER69/veselo-ai)).
+
 
 ### Articles
 
