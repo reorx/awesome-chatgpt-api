@@ -282,6 +282,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A feature-rich Android ChatGPT client with Material Design 3, supporting GPT-4 Vision, DALL·E image generation, assistant mode, and a community prompts store. Allows users to configure their own API key.
 
+- [Alook](https://alook.ai/chatgpt-group-chat)
+
+    Open-source (Apache-2.0) multiplayer desktop, web, and mobile chat workspace ($0 per human seat) that lets teammates collaborate in shared rooms and connect local Codex, Claude Code, and OpenCode agents via `@alook/daemon`.
+
 ### Special-purpose
 
 - [ChatGPT Translator](https://github.com/simpleapples/chatgpt-translator)
