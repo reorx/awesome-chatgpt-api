@@ -506,6 +506,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     Helpful for bypassing network restrictions or IP rate limits.
 
 
+- [MartLLM](https://martllm.com)
+
+    An API marketplace for text, image, video and audio models: one OpenAI-compatible key, each request billed at the seller offer that serves it.
+
 ### Articles
 
 - [I got early access to ChatGPT API and then pushed it to it’s limits. Here’s what you need to know. — Buildt](https://www.buildt.ai/blog/vm3qozd4qfrbbyzukqhynrwm9vb9tq)
