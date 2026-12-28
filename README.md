@@ -240,6 +240,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month.
 
+- [Health Vietnam](https://healthvietnam.com)
+
+    Bilingual/15-language educational health directory featuring 60 browser-private clinical calculators (60/60 statelessly callable via MCP), 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, 5 installable `SKILL.md` clinical/nutrition skills, localized public Methodology Centers, and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools — educational reference only, Zero-PHI). Source & MCP/Skills: [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com).
+
 
 ## Desktop & Mobile Apps
 
