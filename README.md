@@ -171,6 +171,10 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
 
     A better UI for ChatGPT, with enhanced features like fast response, chat search, integrations, prompt library, etc.
 
+- [Phở Chat](https://pho.chat/)
+
+    GPT, Claude, Gemini, Grok and DeepSeek in one workspace. Bring your own key from OpenAI, Anthropic, Google, xAI, DeepSeek, Groq or OpenRouter with no markup; answers can cite real sources (PubMed, Crossref, OpenAlex). Free plan available.
+
 - [ChatGPT Next Web](https://github.com/Yidadaa/ChatGPT-Next-Web)<img src="https://img.shields.io/badge/-self--hosted-1adc61" />
 
     One-Click to deploy well-designed ChatGPT web UI on Vercel. The interface is polished to support pesponsive design, dark mode and PWA. With features like builtin prompts library, conversation compression, and export chat history as Markdown file.
