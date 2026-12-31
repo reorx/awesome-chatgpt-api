@@ -241,6 +241,11 @@ Visit the website to get latest updates: [awesome-chatgpt-api.top](https://aweso
     Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok. BYOK, self-hosted, $0/month.
 
 
+
+- [WareRushAI](https://warerushai.com/alternatives/shopify-stocky)
+
+    AI-powered omnichannel inventory forecasting, purchase-order automation, and real-time multi-marketplace sync platform (Shopify Stocky alternative) with native LLM & Remote MCP assistant integration.
+
 ## Desktop & Mobile Apps
 
 
